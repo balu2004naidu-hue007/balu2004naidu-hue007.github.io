@@ -5,11 +5,24 @@
 <main id="home">
 <section class="hero"><div><small>BENGALURU, INDIA &nbsp; / &nbsp; ECE · 2027</small>
 <h1>Balaji Naidu V<span>.</span></h1><h2>Embedded firmware, FPGA design and automotive software</h2>
-<p>I study electronics and communication engineering at AMC Engineering College. I build systems that detect faults and recover from them, from a Cortex-M4 scheduler to a CubeSat computer.</p>
-<div class="row"><a class="cta" href="#projects">Explore my work ↓</a><a href="#resumes">Get my résumé ↗</a></div></div>
+<p>I study electronics and communication engineering at AMC Engineering College. I build embedded systems, from a handheld sugarcane classifier to a Cortex-M4 scheduler. I also design and simulate fault recovery for a CubeSat computer.</p>
+<div class="row"><a class="cta" href="#projects">Explore my work ↓</a><a href="#sugar">See the prototype ↓</a><a href="#resumes">Résumés ↓</a></div></div>
 <div class="pcb"><small>OBC6B &nbsp; / &nbsp; NODE · FRONT COPPER</small><a href="Board-Explorer.html" aria-label="Explore four CubeSat circuit boards"><img src="node.svg" alt="KiCad front copper layout for the OBC6B six-layer lane board"></a><a class="explore" href="Board-Explorer.html">Explore in 3D ↗</a></div></section>
 <section id="projects"><small>01 &nbsp; / &nbsp; PROJECTS</small><h2>Selected engineering work</h2>
-<article id="obc"><small>FEATURED &nbsp; / &nbsp; OPENEDA 6B</small><h3>What if one processor gets it wrong?</h3>
+<article id="sugar">
+<small>HARDWARE &nbsp; / &nbsp; ESP32-S3 · EDGE AI</small>
+<h3>Sugarcane maturity in the palm of a hand</h3>
+<p>My handheld prototype runs a quantized YOLO11n model on an ESP32-S3. The OLED shows the top prediction. A phone connected over local Wi-Fi shows a box and predicted class for each detection.</p>
+<div class="gallery">
+<a href="device/handheld.webp"><img src="device/handheld.webp" alt="Handheld display showing Not Mature, Low Brix and two detections"><b>OLED result</b><span>Low Brix · 2 detections</span></a>
+<a href="device/assembly.webp"><img src="device/assembly.webp" alt="Open enclosure showing wiring, boards, display and battery"><b>Inside the device</b><span>Boards, wiring and battery</span></a>
+<a href="device/high.webp"><img src="device/high.webp" alt="Two High Brix predictions on the mobile dashboard"><b>Mature</b><span>High + High · 3.8 s total</span></a>
+<a href="device/mixed.webp"><img src="device/mixed.webp" alt="Low and Medium Brix predictions shown as Not Mature"><b>Not mature</b><span>Low + Medium · 3.6 s total</span></a>
+</div>
+<p>Both phone examples show <strong>3.4 s on the device</strong>. Total time includes Wi-Fi. In the mixed example, Low ranked highest and determined the verdict. These are image predictions. Measuring sugar content requires a reference reading from the same stalk.</p>
+<div class="row"><a class="cta" href="https://github.com/balu2004naidu-hue007/Sugarcane-Maturity-Detector">Explore the firmware ↗</a><a href="https://github.com/balu2004naidu-hue007/Sugarcane-Maturity-Detector/blob/main/field-tests.csv">Field test sheet</a></div>
+</article>
+<article id="obc"><small>FEATURED &nbsp; / &nbsp; OBC6B · DESIGN STUDY</small><h3>What if one processor gets it wrong?</h3>
 <p>In OBC6B, three STM32 processors propose commands and an iCE40 FPGA checks their votes. Try the isolated fault and then the shared false input. The second case shows why agreement alone cannot guarantee a correct decision.</p>
 <div class="flow"><b>Shared request</b><em>→</em><b>3 STM32 lanes</b><em>→</em><b>FPGA voter</b><em>→</em><b>Advisory output</b></div>
 <p>Four KiCad boards passed configured design checks. The 90-day simulation excluded the shared false input. The separate test produced 50 incorrect commands. Hardware testing and peak power verification remain open.</p>

@@ -2,3 +2,12 @@
 #filters,#tabs{gap:8px}button,select,input{cursor:pointer;font:600 15px Arial;padding:10px 14px;border-radius:6px}button{background:#e5ede9;color:#214844}button:hover,button[aria-pressed=true]{background:#126754;color:white}#cards,#pdfs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.card,#pdfs a{border:1px solid #cbd9d0;background:white;border-radius:12px;padding:25px;display:flex;flex-direction:column}.card p{font-size:16px;margin:0 0 16px}.card .row{margin-top:auto}.lab button{background:#284951;color:white}.lab button[aria-pressed=true],.lab button:hover{color:#0d3329;background:#acf6ce}#controls{margin-top:30px}select,input{background:white;color:#112f34;max-width:100%}input[type=range]{vertical-align:middle}#result{margin:24px 0}#result strong{font-size:24px;display:block}#result svg{display:block;width:100%;max-width:750px}#result .bar{background:#8bedbd;height:16px;margin:6px 0 14px;border-radius:2px}#pdfs a{flex-direction:row;justify-content:space-between;text-decoration:none}#pdfs a:hover{border-color:#00735a}
 @media(max-width:760px){body{font-size:16px}header{gap:15px}nav{justify-content:space-between;width:100%;gap:8px}.hero,#cards,#pdfs{grid-template-columns:1fr}.hero{gap:32px}section{padding:36px 0}.pcb{max-width:460px;width:100%;justify-self:center}.pcb small{font-size:10px}.flow{flex-direction:column;gap:4px;align-items:stretch;text-align:center}.flow em{transform:rotate(90deg)}.row{gap:14px}.card,#pdfs a{padding:18px}.lab{padding:17px}button{padding:10px;font-size:14px}.pcb a:has(img){width:78%}}
 .photos{display:flex;gap:10px;font-size:14px;margin-top:16px}.photos a{flex:1}.photos img{display:block;width:100%;height:165px;object-fit:contain;background:#eef2ee;border-radius:8px;margin-bottom:4px}.card .photos{order:0}#sugar .row{margin:0}
+
+#sugar{background:#e7eee2;color:#193b33}#sugar small,#sugar a:not(.cta){color:#005847}#sugar p{color:#2d4b43}#sugar .cta{background:#126754;color:white}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:24px 0}
+.gallery a{display:flex;flex-direction:column;gap:3px;text-decoration:none;font-size:16px}
+.gallery a:hover b{text-decoration:underline}
+.gallery img{width:100%;height:clamp(235px,28vw,368px);object-fit:contain;background:#101615;border-radius:9px;margin-bottom:8px}
+.gallery span{font-size:14px;font-weight:400;color:#365546}
+#cards .card{min-width:0}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}.gallery span{font-size:13px}.gallery img{height:56vw}}

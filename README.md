@@ -14,4 +14,8 @@ This static portfolio runs without external scripts or API keys. Run `python -m 
 ## Smoke tests
 
 Check all project filters, the four lab tabs and direct links. Compare 16 and 256 bytes, change the SPI mode and byte, inject 32 CAN errors, then compare persistent and temporary faults. Verify the four PDFs, the six mission scenarios and board selection. Test narrow and wide screens.
-The [sugarcane prototype photographs](https://github.com/balu2004naidu-hue007/Sugarcane-Maturity-Detector/tree/main/assets) show assembly and one output. They do not establish classification accuracy.
+The [sugarcane prototype photographs](https://github.com/balu2004naidu-hue007/Sugarcane-Maturity-Detector/tree/main/assets) show assembly, the OLED and two dashboard examples. They do not establish classification accuracy.
+
+## Browser regression
+
+Install Python Playwright and Chromium, then run `python tests/portfolio.py` from the site root to check mobile and desktop navigation, gallery images, downloads, lab controls and the OBC6B viewers.
